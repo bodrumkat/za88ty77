@@ -315,7 +315,7 @@ async function fetchParts(filename, count, startPct, endPct) {
         setProgress(92);
 
         const config = {
-            dataUrl:            `${BUILD_URL}/1d6cfd81d996b22dea414e8dc4b79fb7.data.br`,
+            dataUrl:            `${BUILD_URL}/1d6cfd81d996b22dea414e8dc4b79fb71.data.br`,
             frameworkUrl:       `${BUILD_URL}/54e01f6c224f723a928e0b847b8e63fb.framework.js`,
             codeUrl:            wasmUrl,
             streamingAssetsUrl: "StreamingAssets",
